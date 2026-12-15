@@ -190,6 +190,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*ARK: Survival Ascended · Updated 2026-12-14 · Shared under the MIT License*
+*ARK: Survival Ascended · Updated 2026-12-15 · Shared under the MIT License*
 
-<!-- updated 2026-12-14 -->
+<!-- updated 2026-12-15 -->
